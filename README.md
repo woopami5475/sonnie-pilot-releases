@@ -1,6 +1,14 @@
 # Sonnie Pilot 下載
 
-這裡只放 Sonnie Pilot 的 Windows 免安裝版（`.exe`），原始碼不在這裡。
+## Windows
+下載 `SonniePilot-<版本>.exe`，雙擊就能用（免安裝版）。
+App 打開時會自動檢查這裡有沒有新版本，按「立即更新」就會換成新版，舊版會自動刪掉。
 
-最新版：直接下載這裡的 `SonniePilot-<版本>.exe`（`latest.json` 寫著目前最新的版本）。
-App 打開時也會自動檢查這裡有沒有新版本。
+## Mac
+下載 `SonniePilot-<版本>-mac.zip`（Mac 安裝包），解壓縮後雙擊裡面的 `一鍵安裝-Mac.command`，
+會在你的 Mac 上做出 App 並裝進「應用程式」。詳細步驟看安裝包裡的 `Mac版說明.md`。
+1.66.0 起，Mac 版打開時也會提示新版本。
+
+`latest.json` 寫著目前最新的版本。
+
+Sonnie Pilot 改編自 [SetPilot](https://github.com/AshHenbrey/setpilot)（by AshHenbrey），以 AGPL-3.0-or-later 授權；Mac 安裝包就是完整原始碼。
